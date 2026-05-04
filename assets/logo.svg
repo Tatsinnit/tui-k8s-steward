@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 450" width="400" height="450">
+  <!-- Background -->
+  <rect width="400" height="450" fill="#0d1117" rx="20"/>
+  
+  <!-- Grogu's Left Ear -->
+  <ellipse cx="95" cy="195" rx="65" ry="25" fill="#5a8a5c" transform="rotate(-25 95 195)"/>
+  <ellipse cx="98" cy="193" rx="55" ry="18" fill="#7ab87c" transform="rotate(-25 98 193)"/>
+  
+  <!-- Grogu's Right Ear -->
+  <ellipse cx="305" cy="195" rx="65" ry="25" fill="#5a8a5c" transform="rotate(25 305 195)"/>
+  <ellipse cx="302" cy="193" rx="55" ry="18" fill="#7ab87c" transform="rotate(25 302 193)"/>
+  
+  <!-- Head -->
+  <ellipse cx="200" cy="185" rx="75" ry="80" fill="#5a8a5c"/>
+  <ellipse cx="200" cy="185" rx="70" ry="75" fill="#7ab87c"/>
+  
+  <!-- Wrinkles on forehead -->
+  <path d="M 170 155 Q 200 148 230 155" fill="none" stroke="#5a8a5c" stroke-width="1.5" opacity="0.5"/>
+  <path d="M 175 163 Q 200 157 225 163" fill="none" stroke="#5a8a5c" stroke-width="1.5" opacity="0.5"/>
+  
+  <!-- Left Eye -->
+  <ellipse cx="175" cy="195" rx="22" ry="24" fill="#1a1a2e"/>
+  <ellipse cx="175" cy="195" rx="18" ry="20" fill="#2d2d44"/>
+  <circle cx="175" cy="193" r="12" fill="#1a1a1a"/>
+  <circle cx="170" cy="188" r="5" fill="#ffffff" opacity="0.8"/>
+  <circle cx="179" cy="198" r="3" fill="#ffffff" opacity="0.4"/>
+  
+  <!-- Right Eye -->
+  <ellipse cx="225" cy="195" rx="22" ry="24" fill="#1a1a2e"/>
+  <ellipse cx="225" cy="195" rx="18" ry="20" fill="#2d2d44"/>
+  <circle cx="225" cy="193" r="12" fill="#1a1a1a"/>
+  <circle cx="220" cy="188" r="5" fill="#ffffff" opacity="0.8"/>
+  <circle cx="229" cy="198" r="3" fill="#ffffff" opacity="0.4"/>
+  
+  <!-- Nose -->
+  <ellipse cx="200" cy="218" rx="4" ry="3" fill="#4a7a4c"/>
+  
+  <!-- Mouth (slight smile) -->
+  <path d="M 188 230 Q 200 238 212 230" fill="none" stroke="#4a7a4c" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Robe / Body -->
+  <path d="M 145 260 Q 140 280 135 340 Q 135 370 200 380 Q 265 370 265 340 Q 260 280 255 260 Q 230 250 200 248 Q 170 250 145 260 Z" fill="#8B7355"/>
+  <path d="M 150 260 Q 148 280 143 335 Q 145 360 200 370 Q 255 360 257 335 Q 252 280 250 260 Q 228 252 200 250 Q 172 252 150 260 Z" fill="#A0895C"/>
+  
+  <!-- Robe collar -->
+  <path d="M 155 258 Q 175 270 200 272 Q 225 270 245 258" fill="none" stroke="#6B5B3E" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Kubernetes Helm on Robe -->
+  <g transform="translate(200, 320)">
+    <!-- Helm wheel -->
+    <circle cx="0" cy="0" r="18" fill="none" stroke="#326CE5" stroke-width="3"/>
+    <circle cx="0" cy="0" r="7" fill="#326CE5"/>
+    <!-- Spokes -->
+    <line x1="0" y1="-7" x2="0" y2="-18" stroke="#326CE5" stroke-width="3"/>
+    <line x1="6" y1="3.5" x2="15.6" y2="9" stroke="#326CE5" stroke-width="3"/>
+    <line x1="-6" y1="3.5" x2="-15.6" y2="9" stroke="#326CE5" stroke-width="3"/>
+    <line x1="6" y1="-3.5" x2="15.6" y2="-9" stroke="#326CE5" stroke-width="3"/>
+    <line x1="-6" y1="-3.5" x2="-15.6" y2="-9" stroke="#326CE5" stroke-width="3"/>
+    <line x1="0" y1="7" x2="0" y2="18" stroke="#326CE5" stroke-width="3"/>
+    <!-- Nodes at spoke ends -->
+    <circle cx="0" cy="-18" r="4" fill="#326CE5"/>
+    <circle cx="15.6" cy="9" r="4" fill="#326CE5"/>
+    <circle cx="-15.6" cy="9" r="4" fill="#326CE5"/>
+    <circle cx="15.6" cy="-9" r="4" fill="#326CE5"/>
+    <circle cx="-15.6" cy="-9" r="4" fill="#326CE5"/>
+    <circle cx="0" cy="18" r="4" fill="#326CE5"/>
+  </g>
+  
+  <!-- Title text -->
+  <text x="200" y="415" text-anchor="middle" font-family="monospace, Courier" font-size="18" font-weight="bold" fill="#c9d1d9">tui-k8s-steward</text>
+  <text x="200" y="440" text-anchor="middle" font-family="monospace, Courier" font-size="12" fill="#8b949e">"This is the Way." ☸</text>
+</svg>

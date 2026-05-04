@@ -1,30 +1,33 @@
-```
-        .---.
-   .-(  o o  )-.
-   |  \ ▽ /  |     tui-k8s-steward
-   '-(  ☸  )-'     Kubernetes Operations Center
-       '---'
-```
+<p align="center">
+  <img src="assets/logo.png" alt="tui-k8s-steward logo — Grogu with Kubernetes helm" width="350"/>
+</p>
+
+<h3 align="center">tui-k8s-steward</h3>
+<p align="center"><em>Kubernetes Operations Center — "This is the Way." 🚀</em></p>
+
+> **⚠️ Note:** This is a proof-of-concept idea — early days. Expect rough edges and rapid changes.
+
+---
 
 A lightweight, guided Terminal UI for Kubernetes operations — an opinionated one-stop shop for AKS lifecycle management, Inspektor Gadget observability, and CLI tooling.
 
 ```
-       .---.                ╭──────────────╮╭──────────────────╮╭────────────────────────╮
-  .-(  o o  )-.             │  NAVIGATOR   ││  CONTEXT & HELP  ││  EXECUTION             │
-  |  \ ▽ /  |  steward     │              ││                  ││                        │
-  '-(  ☸  )-'              │ ▾ ☸ AKS      ││ Create Cluster   ││ $ az aks create \      │
-      '---'                │   ▸ Create   ││                  ││   --resource-group rg  │
-                           │     Scale    ││ Creates a new    ││   --name myCluster     │
-                           │     Upgrade  ││ managed K8s      ││   --node-count 3       │
-                           │ ▸ 🔍 Gadget  ││ cluster...       ││   --generate-ssh-keys  │
-                           │ ▸ 🧰 Tools   ││                  ││                        │
-                           │              ││ 🤖 AI (Ollama)    ││ Merged "myCluster" as  │
-                           │              ││ "Consider using  ││ current context in     │
-                           │              ││ --zones for HA"  ││ /home/user/.kube/config│
-                           │              ││                  ││                        │
-                           │  ↑↓=nav      ││                  ││ ✓ exit 0               │
-                           ╰──────────────╯╰──────────────────╯╰────────────────────────╯
-                            tab=switch panel  q=quit  a=AI suggest  enter=select/run
+╭──────────────╮╭──────────────────╮╭────────────────────────╮
+│  NAVIGATOR   ││  CONTEXT & HELP  ││  EXECUTION             │
+│              ││                  ││                        │
+│ ▾ ☸ AKS      ││ Create Cluster   ││ $ az aks create \      │
+│   ▸ Create   ││                  ││   --resource-group rg  │
+│     Scale    ││ Creates a new    ││   --name myCluster     │
+│     Upgrade  ││ managed K8s      ││   --node-count 3       │
+│ ▸ 🔍 Gadget  ││ cluster...       ││   --generate-ssh-keys  │
+│ ▸ 🧰 Tools   ││                  ││                        │
+│              ││ 🤖 AI (Ollama)    ││ Merged "myCluster" as  │
+│              ││ "Consider using  ││ current context in     │
+│              ││ --zones for HA"  ││ /home/user/.kube/config│
+│              ││                  ││                        │
+│  ↑↓=nav      ││                  ││ ✓ exit 0               │
+╰──────────────╯╰──────────────────╯╰────────────────────────╯
+ tab=switch panel  q=quit  a=AI suggest  enter=select/run
 ```
 
 **Three panels:**
@@ -44,7 +47,7 @@ A lightweight, guided Terminal UI for Kubernetes operations — an opinionated o
 
 ```bash
 # Clone
-git clone https://github.com/tatsatmishra/tui-k8s-steward.git
+git clone https://github.com/Tatsinnit/tui-k8s-steward.git
 cd tui-k8s-steward
 
 # Download dependencies
